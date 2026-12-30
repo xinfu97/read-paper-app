@@ -10,16 +10,16 @@
 
 <p>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-1677FF" alt="Platform" />
-  <img src="https://img.shields.io/badge/Version-v1.2.7-16A34A" alt="Version" />
+  <img src="https://img.shields.io/badge/Version-v1.2.8-16A34A" alt="Version" />
   <img src="https://img.shields.io/badge/License-Proprietary-64748B" alt="License" />
 </p>
 
 <p>
-  <a href="https://github.com/xinfu97/read-paper-app/releases/tag/v1.2.7"><strong>下载 V1.2.7 安装包</strong></a>
+  <a href="https://github.com/xinfu97/read-paper-app/releases/tag/v1.2.8"><strong>下载 V1.2.8 安装包</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/xinfu97/read-paper-app/releases/download/v1.2.7/ReadPaper-Assistant-User-Manual-V1.2.7.pdf"><strong>使用手册（PDF）</strong></a>
+  <a href="https://github.com/xinfu97/read-paper-app/releases/download/v1.2.8/ReadPaper-Assistant-User-Manual-V1.2.8.pdf"><strong>使用手册（PDF）</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/xinfu97/read-paper-app/releases/download/v1.2.7/SHA256SUMS.txt"><strong>文件校验值</strong></a>
+  <a href="https://github.com/xinfu97/read-paper-app/releases/download/v1.2.8/SHA256SUMS.txt"><strong>文件校验值</strong></a>
 </p>
 
 </div>
@@ -130,17 +130,17 @@
 
 ## 下载与安装
 
-前往 [Releases 页面](https://github.com/xinfu97/read-paper-app/releases/tag/v1.2.7) 下载 V1.2.7：
+前往 [Releases 页面](https://github.com/xinfu97/read-paper-app/releases/tag/v1.2.8) 下载 V1.2.8：
 
 | 文件 | 说明 |
 | --- | --- |
-| `ReadPaper-Assistant-v1.2.7-Setup.exe` | Windows 安装包（科研文献整理助手 v1.2.7 Setup.exe） |
-| `ReadPaper-Assistant-User-Manual-V1.2.7.pdf` | 使用手册 |
+| `ReadPaper-Assistant-v1.2.8-Setup.exe` | Windows 安装包（科研文献整理助手 v1.2.8 Setup.exe） |
+| `ReadPaper-Assistant-User-Manual-V1.2.8.pdf` | 使用手册 |
 | `SHA256SUMS.txt` | 安装包与手册的 SHA-256 校验值 |
 
 **安装步骤**
 
-1. 下载并运行 `ReadPaper-Assistant-v1.2.7-Setup.exe`，按安装向导选择安装位置并完成安装。
+1. 下载并运行 `ReadPaper-Assistant-v1.2.8-Setup.exe`，按安装向导选择安装位置并完成安装。
 2. 安装包未进行代码签名，Windows SmartScreen 可能提示「未知发布者」，请点击「更多信息 → 仍要运行」。
 3. 支持 Windows 10 / 11 64 位。
 4. 软件数据默认保存在 `%APPDATA%\read-paper-app-1.2`，本地数据不会被上传。
