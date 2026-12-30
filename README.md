@@ -10,8 +10,8 @@
 
 Release 资产包含：
 
-- `科研文献整理助手 v1.2.7 Setup.exe`：Windows 安装版
-- `科研文献整理助手_使用手册_V1.2.7.pdf`：使用手册
+- `ReadPaper-Assistant-v1.2.7-Setup.exe`：Windows 安装版（科研文献整理助手 v1.2.7 Setup.exe）
+- `ReadPaper-Assistant-User-Manual-V1.2.7.pdf`：使用手册（科研文献整理助手_使用手册_V1.2.7.pdf）
 - `SHA256SUMS.txt`：安装包与使用手册校验值
 
 ## V1.2.7 更新内容
@@ -24,7 +24,7 @@ Release 资产包含：
 
 ## 安装说明
 
-1. 下载并运行 `科研文献整理助手 v1.2.7 Setup.exe`，按向导完成安装。
+1. 下载并运行 `ReadPaper-Assistant-v1.2.7-Setup.exe`，按向导完成安装。
 2. 安装包未进行代码签名，Windows SmartScreen 可能提示未知发布者，请选择「仍要运行」。
 3. 支持 Windows 10 / 11 64 位。
 4. 数据保存在本机 `%APPDATA%\read-paper-app-1.2`，升级安装不会覆盖旧版归档目录。
